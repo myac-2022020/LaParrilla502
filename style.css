@@ -1,0 +1,456 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+.principal{
+    width: 100%;
+    height: auto;
+}
+
+/* OBJETOS Y DETALLES DE PRIMERA VISTA*/
+
+.imgPrincipal{
+  width: 100%;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+  url('/img/emerson-vieira-_aR4l6fj6wQ-unsplash.jpg') no-repeat center/cover;
+}
+
+.titlePrincipal{
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(40px, 8vw, 80px);
+  letter-spacing: 3px;
+  position: absolute;
+  top:40%;
+}
+
+.logoPrincipal{
+  width: 40%;
+  height: 55%;
+  background: url('/img/logo1.png') no-repeat center/cover;
+  position: absolute;
+  top: 25%;
+}
+
+  /*OBJETOS Y DETALLES DE PRIMERA VISTA: NAVBAR*/
+  .navbar {
+  display: flex;
+  position: fixed;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgba(0, 0, 0, 0);
+  color: #fff;
+  flex-wrap: wrap;
+  z-index: 1000;
+  width: 100%;
+  transition: background-color 0.5s;
+}
+
+.navbar.scrolled{
+  background-color: rgba(0, 0, 0, 0.6)
+}
+
+.logo {
+  width: 10vw;
+  height: 15vh;
+  background: url('/img/logo1.png') no-repeat center/cover;
+}
+
+.linkPrincipal{
+  text-decoration: none;
+  color: #fff;
+  transition: color 0.3s ease-out;
+}
+
+.linkPrincipal:hover{
+  color: #ff5e00;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.nav-links li {
+  margin-left: 1rem;
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition-duration: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff5e00;
+}
+
+/* HAMBURGER */
+
+.menu{
+display:none;
+}
+
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+color:white;
+}
+
+/* RESPONSIVE */
+@media (max-width:768px){
+
+.menu-toggle{
+display:block;
+}
+
+/* menú oculto por defecto */
+.nav-links{
+width:100%;
+flex-direction:column;
+align-items:center;
+background:rgba(0,0,0,0);
+max-height:0;
+overflow:hidden;
+transition:0.4s;
+}
+
+/* quitar margen lateral en móvil */
+.nav-links li{
+margin:15px 0;
+}
+
+/* ACTIVACIÓN DEL MENÚ */
+.menu:checked + .menu-toggle + .nav-links{
+max-height:300px;
+padding:20px 0;
+}
+
+}
+
+/* OBJETOS Y DETALLES DE MENU */
+
+.menuContainer{
+  width: 100%;
+  height: auto;
+  background-color: #1a1a1a;
+  font-family: 'Bebas Neue', sans-serif;
+  padding-top: 2vw;
+  padding-bottom: 4vw;
+}
+
+.list a{
+  margin: 5vw 0  0 3vw;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size:50px;
+  margin-bottom:30px;
+  letter-spacing:2px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(35vw,1fr));
+gap:20px;
+}
+
+.menu-item{
+background:#1e1e1e;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.menu-item img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+.menu-item{
+overflow:hidden;
+}
+
+.menu-item img{
+transition:0.4s;
+}
+
+.menu-item:hover img{
+transform:scale(1.1);
+}
+
+.menu-item:hover{
+transform:scale(1.05);
+background:#252525;
+}
+
+.menu-item h3{
+margin-bottom:10px;
+color:#ff4d00;
+}
+
+.menu-item p{
+font-size:14px;
+color:#ccc;
+}
+
+.menu-item span{
+display:block;
+margin-top:10px;
+font-weight:bold;
+font-size:18px;
+color: #ccc;
+}
+
+/* OBJETOS Y DETALLES DE GALERIA */
+
+#galery{
+background:#222;
+min-height:100vh;
+}
+
+.titleGalery{
+  margin: 5vw 0  0 3vw;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size:50px;
+  margin-bottom:30px;
+  letter-spacing:2px;
+}
+
+.galeria-section{
+background:#111;
+text-align:center;
+padding:60px 20px;
+}
+
+.galeria-section h2{
+font-family:'Bebas Neue', sans-serif;
+font-size:50px;
+margin-bottom:30px;
+}
+
+.galeria-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:10px;
+padding: 2vw;
+}
+
+.galeria-grid img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s;
+margin: 1vw;
+}
+
+.galeria-grid img:hover{
+transform:scale(1.05);
+}
+
+/* OBJETOS Y DETALLES DE INFORMACION */
+
+  #aboutUs{
+    background:#1e1e1e;
+    height: auto;
+    padding: 2vw 0 2vw 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .titleAboutUs{
+    margin: 5vw 0  0 3vw;
+    color: #fff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size:50px;
+    margin-bottom:30px;
+    letter-spacing:2px;
+  }
+
+  .contentAbout{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+
+  .contentAboutUs{
+    margin: 0 3vw;
+    color: #ccc;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size:30px;
+    line-height:1.6;
+    flex: 1;
+  }
+
+  .imgAboutUs{
+    width: 45vw;
+    height: auto;
+    flex: 1;
+  }
+
+/* OBJETOS Y DETALLES DE CONTACTO */
+
+#contact{
+background:#333;
+padding: 3vw 0 3vw 0;
+}
+
+.titleContact{
+  margin: 5vw 0  0 3vw;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size:50px;
+  margin-bottom:30px;
+  letter-spacing:2px;
+}
+
+.contentContact{
+  margin: 0 3vw;
+  color: #ccc;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size:30px;
+  line-height:1.6;
+}
+
+.address{
+  color: #ccc;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size:30px;
+  padding: 1vw 0 1vw 3vw;
+}
+
+/* DETALLES DEL FOOTER*/
+
+footer{
+  background:#333;
+  text-align:center;
+  padding:20px 0;
+  color: #fff;
+  font-family: 'Bebas Neue', sans-serif;
+}
+
+/* DETALLES DE BOTON DE WHATSAPP */
+
+.buttonWhatsapp{
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: #25d363;
+  color: #fff;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.buttonWhatsapp i{
+  font-size: 30px;
+}
+
+.buttonWhatsapp:hover{
+  transform: scale(1.1);
+  background: #1ebe5d;
+}
+
+/* MEDIA QUERIES */
+
+@media (max-width: 768px) {
+  /* QUERIES DE PRIMERA VISTA */
+  .logo{
+    width: 15vw;
+    height: 10vh;
+  }
+  .logoPrincipal {
+    width: 60%;
+    height: 40%;
+    top: 30%;
+    left: 5%;
+  }
+
+    /* QUERIES DE MENU */
+
+    .list a{
+      margin: 5vw 0 0 3vw;
+      color: #fff;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 30px;
+      margin-bottom: 30px;
+      letter-spacing: 2px;
+    }
+
+    /* QUERIES DE GALERIA*/
+
+  .titleGalery{
+    margin: 5vw 0  0 3vw;
+    color: #fff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size:30px;
+    margin-bottom:30px;
+    letter-spacing:2px;
+  }
+
+  /* QUERIES DE ABOUT US */
+
+  .titleAboutUs{
+    margin: 5vw 0  0 3vw;
+    color: #fff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size:30px;
+    margin-bottom:30px;
+    letter-spacing:2px;
+  }
+  .contentAboutUs{
+    margin: 0 3vw;
+    color: #ccc;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size:13px;
+    line-height:1.6;
+    flex: 1;
+  }
+  /* QUERIES DE CONTACT*/
+  .titleContact{
+      margin: 5vw 0  0 3vw;
+    color: #fff;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size:30px;
+    margin-bottom:30px;
+    letter-spacing:2px;
+  }
+  .contentContact{
+    margin: 0 3vw;
+    color: #ccc;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size:15px;
+    line-height:1.6;
+  }
+  .address{
+    color: #ccc;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 15px;
+  }
+}
