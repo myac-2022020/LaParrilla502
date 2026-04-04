@@ -19,8 +19,8 @@ html{
   width: 100%;
   min-height: 100vh;
   background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
-  url('/img/emerson-vieira-_aR4l6fj6wQ-unsplash.jpg') no-repeat center/cover;
-  
+  url('img/emerson-vieira-_aR4l6fj6wQ-unsplash.jpg') no-repeat center/cover;
+
 }
 
 .titlePrincipal{
@@ -35,7 +35,7 @@ html{
 .logoPrincipal{
   width: 40%;
   height: 55%;
-  background: url('/img/logo1.png') no-repeat center/cover;
+  background: url('img/logo1.png') no-repeat center/cover;
   position: absolute;
   top: 25%;
 }
